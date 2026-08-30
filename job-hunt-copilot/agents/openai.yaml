@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Hunt Copilot"
+  short_description: "Tailor resumes and prepare evidence-based interviews"
+  default_prompt: "Use $job-hunt-copilot to tailor my resume to this job description without inventing experience."
